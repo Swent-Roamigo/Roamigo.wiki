@@ -327,7 +327,7 @@ investing significant development time in more complex optional features.
 
 ## 7. Decision Log
 
-Important decisions made during meetings should be recorded here.
+Important decisions made during meetings should be recorded [here](https://github.com/Swent-Roamigo/Roamigo/wiki/Decision).
 
 ---
 
