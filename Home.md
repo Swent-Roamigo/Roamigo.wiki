@@ -20,16 +20,6 @@ feedback would be useful, a Draft PR should be opened.
 
 PRs should be submitted early enough for teammates to review them before the Sprint Review.
 
-### Branch Naming
-
-Branches use lowercase letters and short descriptive names.
-
-- `feature/<short-description>` for new functionality
-- `bugfix/<short-description>` for bug fixes
-- `refactor/<short-description>` for restructuring without changing functionality
-- `docs/<short-description>` for documentation changes
-- `chore/<short-description>` for CI, configuration, tooling, or maintenance
-
 ---
 
 ## 2. Pull Requests & Code Reviews
@@ -48,15 +38,7 @@ The reviewer should review both the design and implementation and look for:
 For new features, particular attention should be given to architecture and integration
 with existing components.
 
-A good Pull Request should:
-
-- Focus on one task or a small coherent set of changes
-- Have a clear title
-- Explain what changed and why
-- Avoid unrelated changes
-- Avoid unnecessarily large commits
-- Pass all CI checks
-- Receive at least one teammate approval before merging
+A good Pull Request should follow [this guide](https://github.com/Swent-Roamigo/Roamigo/wiki/Creating-branches-and-writing-pull-requests).
 
 ### Review Comments
 
