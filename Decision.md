@@ -1,6 +1,6 @@
 The decisions done after coach meetings will be done here:
 
-* Warmup
+* Warmup : check the discord channel regularly, be clear about what the app does
 * Sprint 1
 * Sprint 2
 * Sprint 3
