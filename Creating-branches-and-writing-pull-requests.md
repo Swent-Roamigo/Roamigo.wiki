@@ -56,11 +56,11 @@ Checklist:
 * The remote branch contains the latest changes.
 
 Use this command:
-´git push -u origin <branch-type>/<branch-name>´
+`git push -u origin <branch-type>/<branch-name>`
 
 ## 4. Create the PR
 Follow this format: 
-´## Summary
+`## Summary
 Briefly describe what this Pull Request does.
 
 ## Why
@@ -74,5 +74,5 @@ Describe the main changes included in the PR.
 
 ## Screenshots
 Add screenshots, recordings, or other visual evidence when applicable.
-N/A if not required.´
+N/A if not required.`
 
