@@ -97,8 +97,6 @@ Delete the remote branch with the repo interface or with :
 `git push origin --delete <branch-type>/<branch-name>`
 
 Then delete the local branch : 
-`
-git checkout main
-git pull
-git branch -d <branch-type>/<branch-name>
-`
+`git checkout main`
+`git pull`
+`git branch -d <branch-type>/<branch-name>`
