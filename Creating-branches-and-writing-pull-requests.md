@@ -74,5 +74,6 @@ Describe the main changes included in the PR.
 
 ## Screenshots
 Add screenshots, recordings, or other visual evidence when applicable.
-N/A if not required.```
+N/A if not required.
+```
 
