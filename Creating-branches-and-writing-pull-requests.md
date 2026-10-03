@@ -77,3 +77,28 @@ Add screenshots, recordings, or other visual evidence when applicable.
 N/A if not required.
 ```
 
+## 4. When is a PR ready to merge ?
+- It represents one task or a small coherent set of changes.
+- It has a clear and descriptive title.
+- The PR description explains what changed and why.
+- It contains no unrelated changes.
+- Commits are reasonably sized and understandable.
+- All required tests and CI checks pass.
+- All merge conflicts are resolved.
+- Reviewer feedback has been addressed.
+- At least one teammate has approved the Pull Request.
+
+## 5. Deleting the branch
+Checklist before deleting a branch : 
+- The PR was successfully merged.
+- `main` contains the merged changes
+
+Delete the remote branch with the repo interface or with : 
+`git push origin --delete <branch-type>/<branch-name>`
+
+Then delete the local branch : 
+`
+git checkout main
+git pull
+git branch -d <branch-type>/<branch-name>
+`
