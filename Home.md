@@ -205,8 +205,6 @@ The team should:
 Roamigo may contain sensitive information, including:
 
 - Travel plans
-- Tickets
-- Reservations
 - User profiles
 - Location information
 
@@ -217,9 +215,7 @@ Incorrect permissions or security rules could expose this information to other u
 The team should follow these principles:
 
 - Profiles and trips are private by default
-- Only the minimum information required for traveler matching is exposed
 - Firestore security rules are defined and tested before sharing functionality is introduced
-- Access to sensitive travel documents is restricted to authorized users
 - Privacy implications are reviewed when implementing social or location-based features
 
 ---
