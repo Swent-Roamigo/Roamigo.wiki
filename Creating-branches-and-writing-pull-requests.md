@@ -34,21 +34,13 @@ Checklist:
 * Commits messages.
 * Regularly sync the branch with main and solve merge conflicts.
 
-### Commit message format
-type(scope): <description>
+### Commit message 
+Keep commits small and focused. Commit subjects should be short and use the imperative mood.
 
-[optional body]
+Example:
+Add shared trip voting
 
-With the following commit types: 
-1. **`feat`** : Commits that add, adjust, or remove a feature in the API or UI.
-2. **`fix`** : Commits that fix an API or UI bug introduced by or related to a previous `feat` commit.
-3. **`refactor`** : Commits that rewrite or restructure code without changing API or UI behavior.
-4. **`style`** : Commits that address code style without affecting application behavior.  
-5. **`test`** : Commits that add missing tests or correct existing tests.
-6. **`docs`** : Commits that exclusively affect documentation.
-7. **`build`** : Commits that affect build-related components.  
-8. **`ops`** : Commits that affect operational aspects (e.g. CI/CD pipelines) of the project.  
-9. **`chore`** : Commits for general maintenance tasks that do not fit the other categories.
+Use a commit body when useful to explain what changed and why, not how the implementation works.
 
 ## 3. Push the branch
 Checklist:
