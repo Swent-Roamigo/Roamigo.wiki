@@ -31,7 +31,6 @@ Checklist:
 * All changes are related to the purpose of the branch.
 * Unrelated changes have been moved to another branch or PR.
 * Commits are small.
-* Commits messages.
 * Regularly sync the branch with main and solve merge conflicts.
 
 ### Commit message 
