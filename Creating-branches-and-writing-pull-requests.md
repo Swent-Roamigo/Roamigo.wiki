@@ -52,6 +52,8 @@ Use this command:
 ## 4. Create the PR
 Follow this format: 
 ```## Summary
+Closes #<issue-number>
+
 Briefly describe what this Pull Request does.
 
 ## Why
