@@ -79,7 +79,8 @@ found again later.
 ## 4. Architecture Decisions
 
 Roamigo follows an architecture based on MVVM. Below is a high-level diagram (open it in a new tab) describing which parts of the app will communicate with which APIs:
-<img width=100% height="1829" alt="Sans-titre-2026-09-30-1456" src="https://github.com/user-attachments/assets/61eaea86-f27c-4c07-a327-a251b475ef8e" />
+<img width="2400" height="2740" alt="preview8" src="https://github.com/user-attachments/assets/08942896-4b0d-4ba8-a8d1-78b89d741c36" />
+
 
 ## 5. UI/UX Design (Figma)
 The Figma design for Milestone M1 can be found [here](https://www.figma.com/design/MBdvemRiwWcgU1ELe5FVE6/Roamigo-%25E2%2580%2593-UX-Mockup--Copy-?version-id=2410249197984044649&node-id=0-1&p=f&t=bpoCI7ogHxhSagbx-0).
