@@ -81,10 +81,12 @@ found again later.
 Roamigo follows an architecture based on MVVM. Below is a high-level diagram (open it in a new tab) describing which parts of the app will communicate with which APIs:
 <img width=100% height="1829" alt="Sans-titre-2026-09-30-1456" src="https://github.com/user-attachments/assets/61eaea86-f27c-4c07-a327-a251b475ef8e" />
 
+## 5. UI/UX Design (Figma)
+The Figma design for Milestone M1 can be found [here](https://www.figma.com/design/MBdvemRiwWcgU1ELe5FVE6/Roamigo-%25E2%2580%2593-UX-Mockup--Copy-?node-id=0-1&p=f&t=ogY45RA5UUrANx5v-0).
 
 ---
 
-## 5. Team Organization
+## 6. Team Organization
 
 Each team member should plan approximately **17 hours per week** for SwEnt.
 
@@ -106,7 +108,7 @@ from Sprint to Sprint.
 Current role assignments should be visible on the Scrum board.
 
 ---
-## 6. Risk Planning
+## 7. Risk Planning
 
 Risk planning is used to identify technical and organizational issues that could
 affect the development of Roamigo and to define mitigation strategies before these
@@ -114,7 +116,7 @@ risks become blockers.
 
 The main risks currently identified by the team are listed below.
 
-### 6.1 Third-Party API and Service Availability
+### 7.1 Third-Party API and Service Availability
 
 Roamigo depends on several external services and APIs. These services may:
 
@@ -136,7 +138,7 @@ Before relying on an external service, the team should:
 
 ---
 
-### 6.2 External API Integration
+### 7.2 External API Integration
 
 Some APIs may be difficult to integrate or may have incomplete or complex
 documentation. This could delay development.
@@ -157,7 +159,7 @@ verified.
 
 ---
 
-### 6.3 Offline Functionality
+### 7.3 Offline Functionality
 
 Roamigo should keep important trip information available even when the user does not
 have an Internet connection.
@@ -179,7 +181,7 @@ particular attention because travelers may need them without network access.
 
 ---
 
-### 6.4 Firebase and Backend Complexity
+### 7.4 Firebase and Backend Complexity
 
 Authentication, shared trips, user profiles, synchronization, and other collaborative
 features introduce backend complexity.
@@ -200,7 +202,7 @@ The team should:
 
 ---
 
-### 6.5 Privacy and Security
+### 7.5 Privacy and Security
 
 Roamigo may contain sensitive information, including:
 
@@ -220,7 +222,7 @@ The team should follow these principles:
 
 ---
 
-### 6.6 Location-Based Traveler Matching
+### 7.6 Location-Based Traveler Matching
 
 GPS information may be inaccurate, and determining whether travelers are nearby may
 be more complex than initially expected.
@@ -241,7 +243,7 @@ real-time matching.
 
 ---
 
-### 6.7 Camera and Ticket Storage
+### 7.7 Camera and Ticket Storage
 
 Capturing and storing tickets or reservations introduces several potential issues:
 
@@ -265,7 +267,7 @@ incrementally after basic ticket storage is working reliably.
 
 ---
 
-### 6.8 Project Scope
+### 7.8 Project Scope
 
 Roamigo combines several significant areas of functionality:
 
@@ -303,13 +305,13 @@ investing significant development time in more complex optional features.
 
 ---
 
-## 7. Decision Log
+## 8. Decision Log
 
 Important decisions made during meetings should be recorded [here](https://github.com/Swent-Roamigo/Roamigo/wiki/Decision-&-Roles-rotation-(SM-and-PO)).
 
 ---
 
-## 8. Updating This Wiki
+## 9. Updating This Wiki
 
 The Wiki should be updated whenever the team makes a decision that affects how other
 members are expected to work.
