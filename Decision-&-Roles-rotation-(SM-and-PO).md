@@ -11,6 +11,9 @@ The decisions done after coach meetings will be done here:
     * clean up the scrumboard
     * link issues and subissues to PRs
 * Sprint 2
+    * During sprint 4, get external feedbacks from users
+    * If an edit is made while offline (stop sharing), need to persist it in memory so that it syncs when connection returns
+    * We should explicitly decide what happens when timezones channge: is a startDate the whole day and shouldn't change between timezones?
 * Sprint 3
 * Sprint 4
 * Sprint 5
