@@ -15,6 +15,9 @@ The decisions done after coach meetings will be done here:
     * If an edit is made while offline (stop sharing), need to persist it in memory so that it syncs when connection returns
     * We should explicitly decide what happens when timezones channge: is a startDate the whole day and shouldn't change between timezones?
 * Sprint 3
+    * Read SM and PO rules carefully
+    * Update the figma as some screens are hidden behind other screens
+    * [INSERT OTHER]
 * Sprint 4
 * Sprint 5
 * Sprint 6
