@@ -17,7 +17,7 @@ The decisions done after coach meetings will be done here:
 * Sprint 3
     * Read SM and PO rules carefully
     * Update the figma as some screens are hidden behind other screens
-    * [INSERT OTHER]
+    * Update the architecture diagram as soon as an architectural design change happens
 * Sprint 4
 * Sprint 5
 * Sprint 6
