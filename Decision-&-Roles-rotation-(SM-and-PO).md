@@ -22,6 +22,7 @@ The decisions done after coach meetings will be done here:
     * Focus on invitations and more generally, on the collaborative part of the app
     * For M2, be able to create and view an itinerary
     * We could generate an APK with each fresh branch that was merged to main, so that we have an usable APK after each modification of the main branch
+    * Scrum meetings should now go as : PO of current week talks, SM talks about what was done and finally, PO of next week describes the goals of next sprint
 * Sprint 5
 * Sprint 6
 * Sprint 7
