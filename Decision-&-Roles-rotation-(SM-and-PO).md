@@ -19,6 +19,8 @@ The decisions done after coach meetings will be done here:
     * Update the figma as some screens are hidden behind other screens
     * Update the architecture diagram as soon as an architectural design change happens
 * Sprint 4
+    * Focus on invitations and more generally, on the collaborative part of the app
+    * For M2, be able to create and view an itinerary
 * Sprint 5
 * Sprint 6
 * Sprint 7
