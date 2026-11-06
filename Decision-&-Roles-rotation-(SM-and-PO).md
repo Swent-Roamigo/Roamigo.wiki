@@ -32,10 +32,10 @@ The decisions done after coach meetings will be done here:
 
 # Role assignments
 ## Scrum Master rotation
-- Sprint 1 (Week of Oct 5) : Milos
-- Sprint 2 (Week of Oct 12) : Léo
-- Sprint 3 (Week of Oct 19) : Ghita
-- Sprint 4 (Week of Oct 26) : Nikolay
+- ~~Sprint 1 (Week of Oct 5) : Milos~~
+- ~~Sprint 2 (Week of Oct 12) : Léo~~
+- ~~Sprint 3 (Week of Oct 19) : Ghita~~
+- ~~Sprint 4 (Week of Oct 26) : Nikolay~~
 - Sprint 5 (Week of Nov 2) : Misha
 - Sprint 6 (Week of Nov 9) : Erik
 - Sprint 7 (Week of Nov 16) : Constantin
@@ -44,10 +44,10 @@ The decisions done after coach meetings will be done here:
 - Sprint 10 (Week of Dec 7) : Ghita
 
 ## Product owner rotation
-- Sprint 1 (Week of Oct 5) : Erik
-- Sprint 2 (Week of Oct 12) : Misha
-- Sprint 3 (Week of Oct 19) : Constantin
-- Sprint 4 (Week of Oct 26) : Milos
+- ~~Sprint 1 (Week of Oct 5) : Erik~~
+- ~~Sprint 2 (Week of Oct 12) : Misha~~
+- ~~Sprint 3 (Week of Oct 19) : Constantin~~
+- ~~Sprint 4 (Week of Oct 26) : Milos~~
 - Sprint 5 (Week of Nov 2) : Léo
 - Sprint 6 (Week of Nov 9) : Ghita
 - Sprint 7 (Week of Nov 16) : Nikolay
