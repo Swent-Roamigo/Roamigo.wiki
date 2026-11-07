@@ -23,6 +23,16 @@ The decisions done after coach meetings will be done here:
     * For M2, be able to create and view an itinerary
     * We could generate an APK with each fresh branch that was merged to main, so that we have an usable APK after each modification of the main branch
     * Scrum meetings should now go as : PO of current week talks, SM talks about what was done and finally, PO of next week describes the goals of next sprint
+    * Get feedbacks from real users on sprint 6 (as a sprint task) and implement those changes in sprint 7
+    * After creating a trip, add a button that goes back to the homepage (without needing to view trip details or press the back button)
+    * Make a category of tasks (e.g. bugs) that anyone can complete, for those that are dependent (blocked) on their sprint
+    * Feedback from Gaël : 
+        * There's a missing icon and name for the app when downloaded on a phone
+        * The Map shows a black screen on the APK
+        * Mapbox modifier can be removed as long as the app isn't published
+        * Button for finishing trip creation is missing
+        * Vote results are not visible
+        * Open votes are not showing, in UX terms, we should put the open votes on the trip details
 * Sprint 5
 * Sprint 6
 * Sprint 7
