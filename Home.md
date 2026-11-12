@@ -79,7 +79,7 @@ found again later.
 ## 4. Architecture Decisions
 
 Roamigo follows an architecture based on MVVM. Below is a high-level diagram (open it in a new tab) describing which parts of the app will communicate with which APIs:
-<img width="2570" height="3221" alt="architecture" src="https://github.com/user-attachments/assets/abecbe5d-2597-4f8d-8dd3-d25d8fcc6bda" />
+<img width="2570" height="3725" alt="architecture" src="https://github.com/user-attachments/assets/7e01eb3e-742d-46ca-8db1-b3d2a99c86d9" />
 
 
 ## 5. UI/UX Design (Figma)
