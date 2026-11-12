@@ -82,16 +82,16 @@ Roamigo follows an architecture based on MVVM.
 
 ### Architecture diagram — M2 (12 Nov 2026)
 
-Synced with `main` @ `cf0758b`, plus the open PRs #248, #287 and #290 (marked `[PR #n]` in the diagram). The diagram shows the target architecture: the table below lists which parts are built on `main` and which are still planned. Open the image in a new tab to read it.
+Synced with `main` @ `cf0758b`, plus PRs #248, #287 and #290 (marked `[PR #n]` in the diagram; #287 has since been merged). The diagram shows the target architecture: the table below lists which parts are built on `main` and which are still planned. Open the image in a new tab to read it.
 
 <img width="2570" height="3725" alt="Roamigo architecture diagram, M2" src="https://github.com/user-attachments/assets/7e01eb3e-742d-46ca-8db1-b3d2a99c86d9" />
 
 | Status | Parts of the diagram |
 |---|---|
-| **Built on `main`** | Sign-in, Profile, Permissions, Trips home, trip creation (Destination, Dates & travelers, Trip ready), Trip details, Trip members, Trip history, Explored world, Trip overview map, Trip map tab with live member locations, Votes (list, vote, create, close, results), Photos (capture, offline queue, upload). Repositories: Auth, Trip, User, Friend, Destination, VisitedCountry, Vote, Photo, Location, Connectivity. |
+| **Built on `main`** | Sign-in, Profile, Permissions, Trips home, trip creation (Destination, Dates & travelers, Trip ready), Trip details, Trip members, Trip history, Explored world, Trip overview map, Trip map tab with live member locations, Votes (list, vote, create, close, results, tie resolution and revotes from #287), Photos (capture, offline queue, upload). Repositories: Auth, Trip, User, Friend, Destination, VisitedCountry, Vote, Photo, Location, Connectivity. |
 | **Data layer only (no screen yet)** | `ActivityRepository` (activities and suggestions), `PlaceRepository` (Mapbox place search). |
 | **Planned** | Itinerary tab and `ItineraryViewModel`, Suggested places screen and `PlaceViewModel`, `FriendsViewModel` (the Friends screen is not connected to data yet), trip invitations and joining in `TripRepository`. |
-| **In an open PR** | Verified-email user search (#248), tie resolution and revotes (#287), live activity markers on the trip map (#290). |
+| **In an open PR** | Verified-email user search (#248), live activity markers on the trip map (#290). |
 
 ## 5. UI/UX Design (Figma)
 The Figma design for Milestones can be found below : 
