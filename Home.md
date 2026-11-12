@@ -85,7 +85,7 @@ Roamigo follows an architecture based on MVVM. Below is a high-level diagram (op
 ## 5. UI/UX Design (Figma)
 The Figma design for Milestones can be found below : 
 * M1 can be found [here](https://www.figma.com/design/MBdvemRiwWcgU1ELe5FVE6/Roamigo-%25E2%2580%2593-UX-Mockup--Copy-?version-id=2410249197984044649&node-id=0-1&p=f&t=bpoCI7ogHxhSagbx-0).
-* M2 can found [here](https://www.figma.com/design/MBdvemRiwWcgU1ELe5FVE6/Roamigo-%E2%80%93-UX-Mockup--Copy-?version-id=2420269772767257129&node-id=2683-26&p=f&t=PKZ1eYp47RiPkkAA-0).
+* M2 can be found [here](https://www.figma.com/design/MBdvemRiwWcgU1ELe5FVE6/Roamigo-%E2%80%93-UX-Mockup--Copy-?version-id=2420269772767257129&node-id=2683-26&p=f&t=PKZ1eYp47RiPkkAA-0).
 
 
 
