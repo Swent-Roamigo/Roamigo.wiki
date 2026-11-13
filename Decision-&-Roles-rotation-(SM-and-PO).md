@@ -46,7 +46,7 @@ The decisions done after coach meetings will be done here:
 - ~~Sprint 2 (Week of Oct 12) : Léo~~
 - ~~Sprint 3 (Week of Oct 19) : Ghita~~
 - ~~Sprint 4 (Week of Oct 26) : Nikolay~~
-- Sprint 5 (Week of Nov 2) : Misha
+- ~~Sprint 5 (Week of Nov 2) : Misha~~
 - Sprint 6 (Week of Nov 9) : Erik
 - Sprint 7 (Week of Nov 16) : Constantin
 - Sprint 8 (Week of Nov 23) : Milos
@@ -58,7 +58,7 @@ The decisions done after coach meetings will be done here:
 - ~~Sprint 2 (Week of Oct 12) : Misha~~
 - ~~Sprint 3 (Week of Oct 19) : Constantin~~
 - ~~Sprint 4 (Week of Oct 26) : Milos~~
-- Sprint 5 (Week of Nov 2) : Léo
+- ~~Sprint 5 (Week of Nov 2) : Léo~~
 - Sprint 6 (Week of Nov 9) : Ghita
 - Sprint 7 (Week of Nov 16) : Nikolay
 - Sprint 8 (Week of Nov 23) : Erik
