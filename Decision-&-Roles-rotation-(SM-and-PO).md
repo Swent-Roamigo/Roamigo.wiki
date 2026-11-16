@@ -34,6 +34,8 @@ The decisions done after coach meetings will be done here:
         * Vote results are not visible
         * Open votes are not showing, in UX terms, we should put the open votes on the trip details
 * Sprint 5
+    * Start working on the friends feature, as many features (map, votes, ...) can not be fully tested without it
+    * On the map : change markers to distinguish trip dest from activities (currently both are red)
 * Sprint 6
 * Sprint 7
 * Sprint 8
