@@ -80,8 +80,9 @@ found again later.
 
 Roamigo follows an architecture based on MVVM.
 
-### Architecture diagram — M2 (12 Nov 2026)
+### Architecture diagrams
 
+#### M2 (12 Nov 2026)
 Synced with `main` @ `cf0758b`, plus PRs #248, #287 and #290 (marked `[PR #n]` in the diagram; #287 has since been merged). The diagram shows the target architecture: the table below lists which parts are built on `main` and which are still planned. Open the image in a new tab to read it.
 
 <img width="2570" height="3725" alt="Roamigo architecture diagram, M2" src="https://github.com/user-attachments/assets/7e01eb3e-742d-46ca-8db1-b3d2a99c86d9" />
@@ -92,6 +93,20 @@ Synced with `main` @ `cf0758b`, plus PRs #248, #287 and #290 (marked `[PR #n]` i
 | **Data layer only (no screen yet)** | `ActivityRepository` (activities and suggestions), `PlaceRepository` (Mapbox place search). |
 | **Planned** | Itinerary tab and `ItineraryViewModel`, Suggested places screen and `PlaceViewModel`, `FriendsViewModel` (the Friends screen is not connected to data yet), trip invitations and joining in `TripRepository`. |
 | **In an open PR** | Verified-email user search (#248), live activity markers on the trip map (#290). |
+
+#### Sprint 6 (19 Nov 2026)
+Synced with `main` @ `7ca33fe`, plus PRs #316, #326, #331, #332 and #356 (marked `[PR #n]` in the diagram). PRs #337, #339 and #329 aren't drawn: the first two only change the design system and shared components, and #329 is a draft Friends redesign that the screen now on `main` replaces. The diagram shows the target architecture. Parts marked `[planned]` aren't built yet, and the table below lists what is on `main`. Open the image in a new tab to read it.
+
+<img width="2574" height="4205" alt="architecture" src="https://github.com/user-attachments/assets/c39e365b-4cb3-46e6-9ac1-9e010c5bb892" />
+
+| Status | Parts of the diagram |
+|---|---|
+| **Built on `main`** | Sign-in, Profile, Permissions, Trips home, trip creation (Destination, Dates & travelers, Trip ready), Trip details, Trip members, Trip history, Explored world, Trip overview map, Trip map tab with live member locations and live activity markers (#290), Votes (list, vote, create, close, results, tie resolution and revotes from #287), Photos (capture with the photo's location, offline queue, upload), Friends screen (friends and requests, accept, decline, remove), Invite sheet (share or stop sharing an invitation link). Repositories: Auth, Trip, User (with verified-email search from #248), Friend, Destination, VisitedCountry, Activity, Place, Vote, Photo, Location, Connectivity, plus `TripInvitationService`. Cloud Functions: vote, invitation and email-lookup callables, and the location triggers. |
+| **Built, not reachable from the app yet** | Activity form and `ActivityFormViewModel`, Place picker and `PlacePickerViewModel`, `FriendsSearchViewModel` (no screen yet). The invitation preview and accept functions are deployed, but the app doesn't call them yet. |
+| **Planned** | Itinerary tab and `ItineraryViewModel`, suggestions (the Add sheet's Suggestion action; activities are created as `ACCEPTED` only), editing and deleting activities, sharing a trip from Trip ready. |
+| **In an open PR** | Joining a trip from a link or a code (#316), the activity form's route with the place picker and its entry in the Add sheet (#326, #331), photo markers on the trip map (#332), Friends search screen (#356). |
+
+**Changes since M2:** #248, #287 and #290 are merged. Trip invitations go through `TripInvitationService` and Cloud Functions instead of `TripRepository`, and are stored in a top-level `tripInvitations` collection that only the server can read or write. `FriendsViewModel` is connected, and search moved to `FriendsSearchViewModel`. The Suggested places screen became the Place picker, used by the new activity form. Photos get their position through `PhotoLocator` in `PhotosViewModel` instead of `PhotoRepository`.
 
 ## 5. UI/UX Design (Figma)
 The Figma design for Milestones can be found below : 
