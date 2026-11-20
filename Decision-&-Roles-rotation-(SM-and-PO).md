@@ -35,8 +35,14 @@ The decisions done after coach meetings will be done here:
         * Open votes are not showing, in UX terms, we should put the open votes on the trip details
 * Sprint 5
     * Start working on the friends feature, as many features (map, votes, ...) can not be fully tested without it
-    * On the map : change markers to distinguish trip dest from activities (currently both are red)
+    * On the map : change markers to distinguish trip destinations from activities (currently both are red)
 * Sprint 6
+    * Treat the pitch as an advertisement: we should showcase how our app is unique, for example by presenting a group of traveling friends with organizational issues that resolve them using Roamigo. 
+    * We need to test the app on real devices, mostly for live members locations and all features related to them.
+    * We can provide a fake location to the android emulators, for those who don't have an android device wishing to use location related features.
+    * From now on, the work will start to polish the app: improving the UX and linking some of the "independent" features. No one will start to work on an untouched epic.
+    * Gaël asked if we wanted to publish the app on the Google Play Store. He warned us that this procedure takes around 1 month. In the heat of the moment, it looked like the team didn't want to go through these procedures.
+    * Coaches suggested to simplify the architecture and in particular limiting the amount of external services used by the app. This suggestion was made in case we would publish the app, to simplify 
 * Sprint 7
 * Sprint 8
 * Sprint 9
