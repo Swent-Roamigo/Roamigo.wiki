@@ -108,6 +108,28 @@ Synced with `main` @ `7ca33fe`, plus PRs #316, #326, #331, #332 and #356 (marked
 
 **Changes since M2:** #248, #287 and #290 are merged. Trip invitations go through `TripInvitationService` and Cloud Functions instead of `TripRepository`, and are stored in a top-level `tripInvitations` collection that only the server can read or write. `FriendsViewModel` is connected, and search moved to `FriendsSearchViewModel`. The Suggested places screen became the Place picker, used by the new activity form. Photos get their position through `PhotoLocator` in `PhotosViewModel` instead of `PhotoRepository`.
 
+#### Sprint 7 (26 Nov 2026)
+Synced with `main` @ `9e69a85`, plus PRs #378, #434, #435, #440, #448 and #470 (marked `[PR #n]` in the diagram). PRs #329, #372, #374, #427 and #429 aren't drawn because they only change the UI, and neither are #337 and #339, which only change the design system and shared components. The diagram shows the target architecture. Parts marked `[not wired yet]` are on `main` but no screen uses them yet; the table below lists what is built. Open the image in a new tab to read it.
+
+<img width="3048" height="4525" alt="architecture" src="https://github.com/user-attachments/assets/3bd796c1-2bfc-4f4c-999d-e143bf64c304" />
+
+
+| Status | Parts of the diagram |
+|---|---|
+| **Built on `main`** | Sign-in, Profile, Permissions, Trips home (with joining a trip by code), trip creation (Destination, Dates & travelers, Trip ready), Trip details with the weather forecast card, Trip members (with an Invite button), Trip history, Explored world, Trip overview map, Trip map tab with live member locations, live activity markers and photo markers (#332), Votes (list, vote, create, close, results, tie resolution and revotes, with a dismissible hint), Photos (capture with the photo's location, offline queue, upload), Friends screen (friends and requests: accept, decline, cancel, remove), Friends search (#356), Invite sheet, Join trip from a `roamigo://invite` link or a code (#316), Activity form opened from the Add sheet, with the Place picker (#326, #331). Location sharing resumes when the app restarts. Repositories: Auth, Trip, User, Friend, Destination, VisitedCountry, Activity, Place, Vote, Photo, Location, Connectivity and Weather (Open-Meteo, cached on the phone), plus `TripInvitationService`. Cloud Functions: vote, invitation and email-lookup callables, and the location triggers. |
+| **Built, not reachable from the app yet** | `NotificationRepository` and `NotificationsViewModel` (no inbox screen yet); the notification triggers already write an entry for each new friend request and each new trip vote. `ItineraryViewModel` (no Plan screen yet). `SuggestionVoteRepository`, which writes a suggestion and its YES/NO vote together. The direct trip invitation callables (send, list incoming, list sent), which the app doesn't call yet. |
+| **Planned** | The Add sheet's Suggestion action (activities are created as `ACCEPTED` only), editing activities from the app, sending a trip invitation directly to a friend from the app. |
+| **In an open PR** | Notification inbox screen (#378), its entry from Profile with an unread count and a badge for new friend requests on the Friends tab (#434), opening a new-vote notification on the trip's Votes tab (#435), the day-by-day Plan replacing the Detail tab's content (#440), the weather chip on the Trips home main trip card (#448), directions from the trip map to a maps app (#470). |
+
+**Changes since Sprint 6:** #316, #326, #331, #332 and #356 are merged. The trip has four tabs (Detail, Map, Votes, Photos); the Itinerary tab is no longer drawn, and its day-by-day plan comes in #440 as the content of the first tab. New on `main`:
+- the weather forecast: `TripForecastViewModel` and `WeatherRepository` → `CachingWeatherRepository` wrapping `OpenMeteoWeatherRepository`, cached in DataStore
+- the data layer of in-app notifications: `NotificationRepository`, the `users/{uid}/notifications` collection and two Cloud Functions triggers
+- suggestions created together with their vote (`SuggestionVoteRepository`)
+- direct trip invitations on the server, stored in a `directTripInvitations` collection that only Cloud Functions can read or write
+- `LocationSharingRestoreViewModel`, which resumes location sharing at launch
+
+The `[planned]` tag is replaced by `[not wired yet]`, for code on `main` that no screen uses yet.
+
 ## 5. UI/UX Design (Figma)
 The Figma design for Milestones can be found below : 
 * M1 can be found [here](https://www.figma.com/design/MBdvemRiwWcgU1ELe5FVE6/Roamigo-%25E2%2580%2593-UX-Mockup--Copy-?version-id=2410249197984044649&node-id=0-1&p=f&t=bpoCI7ogHxhSagbx-0).
