@@ -44,6 +44,7 @@ The decisions done after coach meetings will be done here:
     * Gaël asked if we wanted to publish the app on the Google Play Store. He warned us that this procedure takes around 1 month. In the heat of the moment, it looked like the team didn't want to go through these procedures.
     * Coaches suggested to simplify the architecture and in particular limiting the amount of external services used by the app. This suggestion was made in case we would publish the app, to simplify 
 * Sprint 7
+    * We should now focus on finishing user stories instead of trying to add new features to the app, as we are approaching the M3 deadline.
 * Sprint 8
 * Sprint 9
 * Sprint 10
