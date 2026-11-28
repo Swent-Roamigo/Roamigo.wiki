@@ -45,6 +45,8 @@ The decisions done after coach meetings will be done here:
     * Coaches suggested to simplify the architecture and in particular limiting the amount of external services used by the app. This suggestion was made in case we would publish the app, to simplify 
 * Sprint 7
     * We should now focus on finishing user stories instead of trying to add new features to the app, as we are approaching the M3 deadline.
+    * Have arrows to the left and right of days on the Plan, to show more clearly they mean days of the trip and you can filter with them
+    * For user feedback points, Milos will first filter the ones he think are interesting and not too heavy to implement, and then put them on the scrum board
 * Sprint 8
 * Sprint 9
 * Sprint 10
