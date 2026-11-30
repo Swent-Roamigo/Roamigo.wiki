@@ -78,9 +78,15 @@ Add screenshots, recordings, or other visual evidence when applicable.
 N/A if not required.
 ```
 
+### Link the issue and its priority
+Replace `Closes #<issue-number>` with `Closes #123` when the PR completes the issue, or with `Part of #123` for partial work (`Fixes`, `Resolves`, `Related to` and `Refs` also work; a bare `#123` does not).
+
+The **Priority label** check copies the linked issue's `Priority` (`P0`, `P1` or `P2`) from the [Scrum board](https://github.com/orgs/Swent-Roamigo/projects/1) to a label on the PR, so reviewers know what to take first. Do not add these labels by hand. If the check fails, link an issue, set its priority on the board, then re-run the check. Later priority changes on the board reach the label within the hour. Details are in the [README](https://github.com/Swent-Roamigo/Roamigo#pull-request-priority).
+
 ## 4. When is a PR ready to merge ?
 - It represents one task or a small coherent set of changes.
 - It has a clear and descriptive title.
+- It links its issue and has a priority label (`P0`, `P1` or `P2`).
 - The PR description explains what changed and why.
 - It contains no unrelated changes.
 - Commits are reasonably sized and understandable.
