@@ -85,7 +85,7 @@ Roamigo follows an architecture based on MVVM.
 #### M2 (12 Nov 2026)
 Synced with `main` @ `cf0758b`, plus PRs #248, #287 and #290 (marked `[PR #n]` in the diagram; #287 has since been merged). The diagram shows the target architecture: the table below lists which parts are built on `main` and which are still planned. Open the image in a new tab to read it.
 
-<img width="2570" height="3725" alt="Roamigo architecture diagram, M2" src="https://github.com/user-attachments/assets/7e01eb3e-742d-46ca-8db1-b3d2a99c86d9" />
+[Open the M2 diagram (12 Nov 2026)](https://github.com/user-attachments/assets/7e01eb3e-742d-46ca-8db1-b3d2a99c86d9)
 
 | Status | Parts of the diagram |
 |---|---|
@@ -97,7 +97,7 @@ Synced with `main` @ `cf0758b`, plus PRs #248, #287 and #290 (marked `[PR #n]` i
 #### Sprint 6 (19 Nov 2026)
 Synced with `main` @ `7ca33fe`, plus PRs #316, #326, #331, #332 and #356 (marked `[PR #n]` in the diagram). PRs #337, #339 and #329 aren't drawn: the first two only change the design system and shared components, and #329 is a draft Friends redesign that the screen now on `main` replaces. The diagram shows the target architecture. Parts marked `[planned]` aren't built yet, and the table below lists what is on `main`. Open the image in a new tab to read it.
 
-<img width="2574" height="4205" alt="architecture" src="https://github.com/user-attachments/assets/c39e365b-4cb3-46e6-9ac1-9e010c5bb892" />
+[Open the Sprint 6 diagram (19 Nov 2026)](https://github.com/user-attachments/assets/c39e365b-4cb3-46e6-9ac1-9e010c5bb892)
 
 | Status | Parts of the diagram |
 |---|---|
@@ -111,8 +111,7 @@ Synced with `main` @ `7ca33fe`, plus PRs #316, #326, #331, #332 and #356 (marked
 #### Sprint 7 (26 Nov 2026)
 Synced with `main` @ `9e69a85`, plus PRs #378, #434, #435, #440, #448 and #470 (marked `[PR #n]` in the diagram). PRs #329, #372, #374, #427 and #429 aren't drawn because they only change the UI, and neither are #337 and #339, which only change the design system and shared components. The diagram shows the target architecture. Parts marked `[not wired yet]` are on `main` but no screen uses them yet; the table below lists what is built. Open the image in a new tab to read it.
 
-<img width="3048" height="4525" alt="architecture" src="https://github.com/user-attachments/assets/3bd796c1-2bfc-4f4c-999d-e143bf64c304" />
-
+[Open the Sprint 7 diagram (26 Nov 2026)](https://github.com/user-attachments/assets/3bd796c1-2bfc-4f4c-999d-e143bf64c304)
 
 | Status | Parts of the diagram |
 |---|---|
