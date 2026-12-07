@@ -20,7 +20,9 @@ A pull request is mergeable only when all of them are green on its **current hea
 Tests use the project `demo-roamigo`, so they never touch real data. Ports are in `firebase.json`: Auth 9099, Firestore 8080, Realtime Database 9000, Functions 5001, UI 4000.
 
 ```
+npm ci --prefix functions
 npm --prefix functions run build
+export VOTE_FUNCTIONS_URL=http://127.0.0.1:5001/demo-roamigo/europe-west1
 firebase emulators:exec --only auth,database,firestore,functions --project demo-roamigo \
   'node --test tests/firestore/*.test.mjs'
 ```

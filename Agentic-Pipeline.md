@@ -18,8 +18,12 @@ The pipeline lives in the repository, so any Claude Code session that opens it f
 | Skill `open-pr` | Template, issue link, no priority label, no private links, draft until green |
 | Skill `review-teammate-pr` | Gate first, checklist, `Important`/`Question`/`Nitpick` prefixes, stale-review check |
 | Skill `add-callable` | Function, rules, Android service and the allowed **and** refused tests, plus the deploy note |
-| `pr-gate.sh` | Exits 0 only when every check has passed on the pull request's current head |
-| Guard hook | Refuses pushing to `main`, committing secrets, setting priority labels, session links, closing or merging pull requests, and approving a pull request that is not green |
+| `pr-gate.sh` | Exits 0 only when the required checks (`CI`, `Priority label`, `SonarCloud Code Analysis`) have all reported and passed on the pull request's current head |
+| Guard hook | Refuses pushing to `main` (also a bare `git push` while on it), committing secrets (also through `git add -A`), setting priority labels, session links, closing or merging pull requests, and approving a pull request that is not green. A precaution against accidents, not a security boundary; branch protection and CI remain the real enforcement |
+
+## Other agents (Codex and others)
+
+The rules (`AGENTS.md`), the procedure and the gate script work with any agent. Skill discovery, the reviewer subagent and the guard hook are Claude Code specific. With another agent, follow the same steps by hand and run `pr-gate.sh` yourself before approving; the forbidden-command list is **not** enforced there. Details: [Using it with another agent](https://github.com/Swent-Roamigo/Roamigo/blob/main/docs/agentic-workflow.md#using-it-with-another-agent-codex-and-others).
 
 ## Mistakes that produced a rule
 

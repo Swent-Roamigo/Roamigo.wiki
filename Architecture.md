@@ -10,7 +10,7 @@ The overview, with a diagram of the layers, is in the [repository docs](https://
 
 **Problem.** If a client could edit a trip's `memberIds`, anyone could add themselves to any trip and read its locations and photos.
 
-**Solution.** Only Cloud Functions change membership. `firestore.rules` refuses client writes to `memberIds` and to `trips/{id}/members`. A user joins through `acceptTripInvitation`, which adds them to `memberIds` and creates the member document in **one transaction**. An invitation token is 16 random bytes; unknown, revoked and expired codes all answer `not-found`, so codes cannot be probed. A trip holds at most 10 members. Details: [Trip invitations](https://github.com/Swent-Roamigo/Roamigo/blob/main/docs/trip-invitations.md).
+**Solution.** A client may create a trip with itself as the only member and write the matching `OWNER` member document, under strict rules (the server sets the timestamps). After that, only Cloud Functions change membership: `firestore.rules` refuses client writes to `memberIds` and to `trips/{id}/members` for existing trips. A user joins through `acceptTripInvitation`, which adds them to `memberIds` and creates the member document in **one transaction**. An invitation token is 16 random bytes; unknown, revoked and expired codes all answer `not-found`, so codes cannot be probed. A trip holds at most 10 members. Details: [Trip invitations](https://github.com/Swent-Roamigo/Roamigo/blob/main/docs/trip-invitations.md).
 
 **Consequence for developers.** Anything that changes members (invite, join, remove) is a callable with a backend test for the allowed case **and** the refused case. Hiding a button in the UI is never enough.
 
