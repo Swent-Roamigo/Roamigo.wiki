@@ -4,6 +4,8 @@ After each team meeting, important decisions regarding development, architecture
 workflow, communication, conventions, risks, and project organization should be
 recorded here.
 
+**New here?** Start with [Onboarding](Onboarding). Then read [Architecture](Architecture), [Testing and CI](Testing-and-CI) and the [Agentic pipeline](Agentic-Pipeline). The code-level docs are in the [repository's `docs/` folder](https://github.com/Swent-Roamigo/Roamigo/tree/main/docs).
+
 The goal is to make team decisions easy to find and avoid ambiguity during development.
 
 ---
@@ -166,6 +168,7 @@ The Figma design for Milestones can be found below :
 
 * M1 APK: [Milestone M1 — APK](https://github.com/Swent-Roamigo/Roamigo/wiki/Milestone-M1-%E2%80%94-APK)
 * M2 APK: [Milestone M2 — APK](https://github.com/Swent-Roamigo/Roamigo/wiki/Milestone-M2-%E2%80%94-APK)
+* M3 APK: [Milestone M3 — APK](https://github.com/Swent-Roamigo/Roamigo/wiki/Milestone-M3-%E2%80%94-APK)
 
 ---
 
