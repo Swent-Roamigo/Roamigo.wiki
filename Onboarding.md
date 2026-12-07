@@ -8,7 +8,7 @@ This page takes a new teammate, or a fresh AI agent, from nothing to a merged pu
 2. Clone [Swent-Roamigo/Roamigo](https://github.com/Swent-Roamigo/Roamigo/blob/main/README.md) and open it in Android Studio.
 3. Put `google-services.json` into `app/` (get it from the team; it is git-ignored and never committed).
 4. Add the Mapbox public token as `MAPBOX_ACCESS_TOKEN` in `local.properties` (git-ignored) or as an environment variable.
-5. Run `./gradlew assembleDebug`, then run the app on an emulator.
+5. Run `./gradlew assembleDebug` (on macOS or Linux, `chmod +x gradlew` first if it says permission denied), then run the app on an emulator.
 
 Details: [README, Getting started](https://github.com/Swent-Roamigo/Roamigo/blob/main/README.md#getting-started).
 
@@ -18,7 +18,7 @@ Read [Architecture](Architecture) and [AGENTS.md](https://github.com/Swent-Roami
 
 ## 3. Pick a task
 
-Take an issue from the [Scrum board](https://github.com/orgs/Swent-Roamigo/projects/1) that is in the current Sprint, unassigned, and has acceptance criteria. Tell the team in Telegram that you take it. If the criteria leave a product decision open, ask the Product Owner before you code.
+If you have no issue yet, propose one in Telegram first (a missing test for a date or time-zone edge is a good start); every pull request needs a linked issue. Otherwise take an issue from the [Scrum board](https://github.com/orgs/Swent-Roamigo/projects/1) that is in the current Sprint, unassigned, and has acceptance criteria. Tell the team in Telegram that you take it. If the criteria leave a product decision open, ask the Product Owner before you code.
 
 ## 4. Do the work
 
