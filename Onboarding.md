@@ -18,7 +18,7 @@ Read [Architecture](Architecture) and [AGENTS.md](https://github.com/Swent-Roami
 
 ## 3. Pick a task
 
-If you have no issue yet, propose one in Telegram first (a missing test for a date or time-zone edge is a good start); every pull request needs a linked issue. Otherwise take an issue from the [Scrum board](https://github.com/orgs/Swent-Roamigo/projects/1) that is in the current Sprint, unassigned, and has acceptance criteria. Tell the team in Telegram that you take it. If the criteria leave a product decision open, ask the Product Owner before you code.
+If you have no issue yet, propose one in Telegram first (a missing test for a date or time-zone edge is a good start); every pull request needs a linked issue. Otherwise look for issues labelled [`good first issue`](https://github.com/Swent-Roamigo/Roamigo/labels/good%20first%20issue) or take one from the [Scrum board](https://github.com/orgs/Swent-Roamigo/projects/1) that is in the current Sprint, unassigned, and has acceptance criteria. Tell the team in Telegram that you take it. If the criteria leave a product decision open, ask the Product Owner before you code.
 
 ## 4. Do the work
 
