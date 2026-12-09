@@ -1,9 +1,9 @@
 ## Milestone M3 — APK
 
-[Download the M3 APK from GitHub Actions](https://github.com/Swent-Roamigo/Roamigo/actions/runs/48410762059) (Build Sprint APK run #149, built from `main` at commit `770cb9e`)
+[Download the M3 APK from GitHub Actions](https://github.com/Swent-Roamigo/Roamigo/actions/runs/48421077631) (Build Sprint APK run #150, built from `main` at commit `de7eb16`)
 
 Open the run, scroll to **Artifacts**, download
-**roamigo-770cb9e.apk** ([direct artifact link](https://github.com/Swent-Roamigo/Roamigo/actions/runs/48410762059/artifacts/16336968977)), unzip it and install the APK.
+**roamigo-de7eb16.apk** ([direct artifact link](https://github.com/Swent-Roamigo/Roamigo/actions/runs/48421077631/artifacts/16342953424)), unzip it and install the APK.
 Requires Android 9 or later.
 
 This page is updated automatically after each successful build of `main` started before
