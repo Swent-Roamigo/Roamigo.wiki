@@ -38,9 +38,16 @@ A photo taken offline is first stored in an on-device queue (`DataStorePhotoQueu
 
 ## Hard part 5: working offline
 
-**What works today.** The photo queue above; the weather forecast is cached on the phone (`CachingWeatherRepository` over `OpenMeteoWeatherRepository`); popular places and place photos fall back gracefully when Wikipedia is unavailable.
+**Problem.** A trip is planned and lived mostly where the network is poor, and two people can change the same activity while one of them is offline. The app must stay usable, must never show unconfirmed data as confirmed, and must not lose or duplicate a change.
 
-**In progress.** Reading trips offline and isolating the cache between accounts on one device is in an open pull request (#562). Until it is merged, do not document it as a feature. Risk planning for offline use is in the [Handbook](Home#73-offline-functionality).
+**Solution.**
+
+- **Reads say where they come from.** Repositories return a `TripReadResult` (server confirmed, cached, unavailable offline, permission denied, signed out) instead of a bare value, so a screen can show the *Synced* or *Offline* chip and the time of the last confirmed refresh. A small `TripQueryCache` remembers which queries the server confirmed as empty. Everything is keyed by account and cleared on sign-out, so two accounts on one phone never see each other's trips.
+- **Writes go through a durable queue.** Creating, editing and removing an itinerary activity offline saves the change in `ActivityCreationQueue`, and a WorkManager job (`ActivityCreationSync`) replays it in order when the network returns. A creation keeps its ID and a change keeps its operation ID, so a replay after a lost response never duplicates it. An edit sends only the fields the user changed, so two people editing different fields do not overwrite each other. A change the server refuses (access lost, invalid, conflicting, activity deleted) keeps a final status instead of being retried forever.
+- **Removal can be undone.** A removed activity is hidden at once and can be restored for five seconds; the removal is saved with its deadline, so it survives closing the app.
+- **Photos** use their own on-device queue and background worker (hard part 3), the **forecast** is cached on the phone, and popular places and place photos fall back gracefully when Wikipedia is unavailable.
+
+**Consequences for developers.** A new offline write needs a test for the replay after a lost response, a test for the refused case and a test that sign-out stops it. The full design, with the conflict rules and the accepted limitations, is in [docs/offline.md](https://github.com/Swent-Roamigo/Roamigo/blob/main/docs/offline.md). Risk planning for offline use is in the [Handbook](Home#73-offline-functionality).
 
 ## Hard part 6: external services that fail
 
