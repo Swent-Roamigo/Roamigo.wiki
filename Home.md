@@ -183,6 +183,7 @@ Synced with `main` @ `3cf3ebc`. All the PRs drawn as open in Sprint 8 are now on
 The Figma design for Milestones can be found below : 
 * M1 can be found [here](https://www.figma.com/design/MBdvemRiwWcgU1ELe5FVE6/Roamigo-%25E2%2580%2593-UX-Mockup--Copy-?version-id=2410249197984044649&node-id=0-1&p=f&t=bpoCI7ogHxhSagbx-0).
 * M2 can be found [here](https://www.figma.com/design/MBdvemRiwWcgU1ELe5FVE6/Roamigo-%E2%80%93-UX-Mockup--Copy-?node-id=2869-656&t=Qdxa9y3k8NHBHUDI-0).
+* M3 can be found [here](https://www.figma.com/design/MBdvemRiwWcgU1ELe5FVE6/Roamigo-%E2%80%93-UX-Mockup--Copy-?node-id=3270-5726&p=f).
 * Real-user feedback from Sprint 6, and the issues it led to: [Real-user feedback](https://github.com/Swent-Roamigo/Roamigo/wiki/Real-user-feedback).
 
 
