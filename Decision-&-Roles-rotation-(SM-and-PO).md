@@ -51,7 +51,7 @@ The decisions done after coach meetings will be done here:
     * No major decisions were done.
     * The epics are starting to get finished (suggestions, invitations and offline mode).
 * Sprint 9
-* Sprint 10
+    * No decisions were made. We will only perform some small fixes during sprint 10 and we will not attend BOTA.
 
 # Role assignments
 ## Scrum Master rotation
@@ -63,7 +63,7 @@ The decisions done after coach meetings will be done here:
 - ~~Sprint 6 (Week of Nov 9) : Erik~~
 - ~~Sprint 7 (Week of Nov 16) : Constantin~~
 - ~~Sprint 8 (Week of Nov 23) : Milos~~
-- Sprint 9 (Week of Nov 30) : Léo
+- ~~Sprint 9 (Week of Nov 30) : Léo~~
 - Sprint 10 (Week of Dec 7) : Ghita
 
 ## Product owner rotation
@@ -75,5 +75,5 @@ The decisions done after coach meetings will be done here:
 - ~~Sprint 6 (Week of Nov 9) : Ghita~~
 - ~~Sprint 7 (Week of Nov 16) : Nikolay~~
 - ~~Sprint 8 (Week of Nov 23) : Erik~~
-- Sprint 9 (Week of Nov 30) : Misha
+- ~~Sprint 9 (Week of Nov 30) : Misha~~
 - Sprint 10 (Week of Dec 7) : Constantin
