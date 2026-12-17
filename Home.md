@@ -157,8 +157,7 @@ Synced with `main` @ `c21391d`, plus PRs #490, #538, #539, #542, #543, #556 and 
 #### Sprint 9 (10 Dec 2026)
 Synced with `main` @ `3cf3ebc`. All the PRs drawn as open in Sprint 8 are now on `main`, so the diagram has no `[PR #n]` or `[not wired yet]` marks left. This sync covers `main` only, without open PRs. PRs #520, #522, #563, #564, #565, #573, #580, #581, #582, #583, #584, #585 and #587 change only the UI, so they only update a few screen descriptions. PRs #571, #572, #590, #607, #635, #638 and #641 aren't drawn because they only change tests, documentation and CI. The diagram shows the target architecture, and the table below lists what is built. Open the image in a new tab to read it.
 
-<img width="2898" height="5225" alt="architecture" src="https://github.com/user-attachments/assets/1ebec207-4fff-4c63-8092-0982e78e356c" />
-
+[Open the Sprint 9 diagram (10 Dec 2026)](https://github.com/user-attachments/assets/1ebec207-4fff-4c63-8092-0982e78e356c)
 
 | Status | Parts of the diagram |
 |---|---|
@@ -177,6 +176,31 @@ Synced with `main` @ `3cf3ebc`. All the PRs drawn as open in Sprint 8 are now on
 - Place picker (#538, #539): photos next to the search results, and the city's popular places through `PopularPlaceRepository` → `WikipediaPopularPlaceRepository`, app-wide in `RoamigoApplication`.
 - Trips: one organizer rule, `Trip.isOrganizer` (#543); creation times set by the server and place names capped at 256 characters (#556); the creation draft kept across process death (#557); destination ids stored with the trip (#566).
 - The diagram now gives the real photo limits: compressed to at most 700,000 bytes, and the rules accept up to 800,000.
+
+#### Sprint 10 (17 Dec 2026)
+Synced with `main` @ `ed0407d`, plus PR #653 (marked `[PR #653]` in the diagram), the only open PR. PRs #645, #650, #652, #655, #664, #665, #667 and #669 aren't drawn because they only change the UI or the logic inside existing ViewModels and repositories. Neither are #656, which only changes documentation, and #660, which only removes one-shot reads from the repositories. The diagram shows the target architecture, and the table below lists what is built. Open the image in a new tab to read it.
+ 
+<img width="2823" height="5775" alt="architecture" src="https://github.com/user-attachments/assets/0a9d196e-701d-4da3-bdb1-66b9b229e972" />
+
+
+| Status | Parts of the diagram |
+|---|---|
+| **Built on `main`** | Sign-in, Profile (display name, photo and location sharing cards; Notifications with an unread badge; Trip invitations; Log out with a confirmation), Permissions, Trips home (today's date and a countdown, weather chip on the main trip card, joining a trip by code), trip creation (Destination, Dates & travelers, Trip ready; the draft survives process death), the trip screen with tabs Plan, Map, Votes and Photos (a header with the members, a sync chip that says Offline, how many changes wait, Syncing, how many were not sent, or Synced, and the time of the last confirmed refresh; a message after a reconnect that says what was sent; a banner once the trip has ended; and an Add sheet for an activity, a suggestion, a vote or, for the organizer, an invitation), Plan tab (activities by day with a photo of each place, suggestions waiting for votes, weather forecast card, editing an activity, removing it with Undo, an offline banner, and offline changes the server refused, which can be dismissed), Trip members (the organizer invites and removes members; the owner deletes the trip), Trip history (grouped by year, with the countries explored), Explored world, Trip overview map (one pin per trip, labelled with when it is, and a trip list with a photo of each city), Trip map tab (live member locations, activity and suggestion pins with their details, photo markers, directions in an external maps app, the location chip that turns sharing on or off, a message when device location is off), Votes (list, vote, create, close, results, tie resolution and revotes, suggestions to vote on, voter avatars on each option, the number of members who have not voted before closing a vote, a new-vote draft that survives process death, a hint that can be reopened), Photos (capture with the photo's location, offline queue, upload), Friends screen (the newest friends first, a page at a time, with the total), Friends search, Notifications inbox (a new-vote entry opens the trip's Votes tab; an invitation entry opens Trip invitations), Trip invitations (accept or decline a friend's invitation, retry a response that may not have arrived), Invite sheet (Link and Friends tabs), Join trip from a link or a code, Activity form for new and existing activities (works offline), Suggestion form opened from the Add sheet, Place picker (searches around the trip's destination, photos next to the results, the city's popular places). Repositories: Auth, Trip, User (with an in-memory profile cache), Friend, Notification, Destination, VisitedCountry, Activity (an offline layer over Firestore), SuggestionVote, Place, PlacePhoto, PopularPlace, Vote, Photo, Location, Connectivity, TripSync and Weather, plus `TripInvitationService` and `TripDeletionService`. Cloud Functions: vote callables; invitation callables (links, direct invitations, removing a member); trip deletion and email-lookup callables; the location triggers; and the new-vote notification trigger. |
+| **Built, not reachable from the app yet** | Nothing: every part of the diagram is used by a screen. |
+| **Planned** | Nothing: the diagram has no planned parts. |
+| **In an open PR** | The trip you share with each friend, shown on the Friends screen (#653). |
+ 
+**Changes since Sprint 9:** #591, #646, #647, #648, #651, #654, #657, #659, #661, #662, #666 and #671 are merged and drawn. Main changes:
+- Trip sync state (#647, #648), shown in a new diagram row: `TripSyncViewModel` observes `TripSyncRepository` → `DefaultTripSyncRepository`, which combines the activity queue, the photo queue, `ConnectivityRepository` and the state of the WorkManager jobs (new device box). The header chip no longer only says that the device is online: it also counts waiting changes and shows *Syncing*, as planned in Sprint 9 (#275). `SentWorkLog` keeps what the activity and photo syncs sent until the trip screen has told the user.
+- Activity queue (#646, #648, #666): the Plan tab shows the offline changes the server refused, and the user can dismiss them. Finished entries leave the queue once they are shown or dismissed, or after 7 days. Malformed activity documents are skipped, so the rest of the trip stays readable.
+- Friends and profiles (#657): `FriendRepository` loads the newest friends a page at a time, with a new Firestore index, and counts them on the server. `CachingUserRepository` now wraps `UserRepositoryFirestore` and keeps profiles in memory for 10 minutes, per account.
+- Votes (#651, #661, #662): `VoterProfilesViewModel` shows who voted for each option, only while the server confirms that the viewer is a member of the trip. `VoteRepository` gains `observeBallotSnapshots` and `observeConfirmedMemberIds`. The close dialog uses them to say how many members have not voted.
+- New-vote draft (#671): `CreateVoteViewModel` keeps the draft in `SavedStateHandle`, and a retry reuses the same vote ID.
+- Trip overview map (#654): `TripOverviewMapViewModel` now also reads `DestinationRepository`, for the city photos already kept on the phone.
+- Trip screen (#591, #659): the Add sheet gains Invite for the organizer, and `TripRoute` is split into shared state, location sharing and a section host.
+- In the open PR (#653): `FriendsViewModel` also depends on `TripRepository`, and reads the user's trips once to find the one shared with each friend.
+ 
+Cloud Functions, `firestore.rules` and `database.rules.json` have not changed since Sprint 9.
 
 
 ## 5. UI/UX Design (Figma)
